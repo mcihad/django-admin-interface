@@ -4,6 +4,30 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.32.0](https://github.com/fabiocaccamo/django-admin-interface/releases/tag/0.32.0) - 2025-12-19
+-   [python] Add `Python 3.14` support.
+-   [python] Add `Django 6.0` support.
+-   [css] Update style for `Django 6.0`.
+
+## [0.31.1](https://github.com/fabiocaccamo/django-admin-interface/releases/tag/0.31.1) - 2025-12-02
+-   [js] Prevent modal popup navigation links from opening a modal. (by [julianwachholz](https://github.com/julianwachholz) #462)
+-   [i18n] Add Arabic translation. #459 (by [@khaledsukkar2](https://github.com/khaledsukkar2) in #460)
+-   [ci] Bump actions.
+-   [ci] Bump `pre-commit` hooks.
+-   [ci] Bump test requirements.
+
+## [0.31.0](https://github.com/fabiocaccamo/django-admin-interface/releases/tag/0.31.0) - 2025-11-10
+-   [python] Add option for making changelist actions sticky.
+-   [python] Enable by default sticky behavior.
+-   [js] Move inline JS to separate modules to fix CSP issues.
+-   [css] Fix next-page button margins in RTL. #441 (#442).
+-   [css] Fix inlines delete-link icon size.
+-   [css] Fix filter-horizontal selected options text color.
+-   [i18n] Update all missing translations.
+-   [ci] Bump actions.
+-   [ci] Bump `pre-commit` hooks.
+-   [ci] Bump test requirements.
+
 ## [0.30.1](https://github.com/fabiocaccamo/django-admin-interface/releases/tag/0.30.1) - 2025-06-12
 -   [js] Fix paginator links inside modal (from `raw_id_fields`) returns `404`. #420
 -   [css] Fix `Django 5.2` selector style. #435

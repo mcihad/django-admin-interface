@@ -10,9 +10,9 @@
 [![](https://img.shields.io/github/actions/workflow/status/fabiocaccamo/django-admin-interface/test-package.yml?branch=main&label=build&logo=github)](https://github.com/fabiocaccamo/django-admin-interface)
 [![](https://img.shields.io/codecov/c/gh/fabiocaccamo/django-admin-interface?logo=codecov)](https://codecov.io/gh/fabiocaccamo/django-admin-interface)
 [![](https://img.shields.io/codacy/grade/21cb657283c04e70b56fb935277a1ad1?logo=codacy)](https://www.codacy.com/app/fabiocaccamo/django-admin-interface)
-[![](https://img.shields.io/codeclimate/maintainability/fabiocaccamo/django-admin-interface?logo=code-climate)](https://codeclimate.com/github/fabiocaccamo/django-admin-interface/)
 [![](https://img.shields.io/badge/code%20style-black-000000.svg?logo=python&logoColor=black)](https://github.com/psf/black)
 [![](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/fabiocaccamo/django-admin-interface/badge)](https://securityscorecards.dev/viewer/?uri=github.com/fabiocaccamo/django-admin-interface)
 
 # django-admin-interface
 django-admin-interface is a modern **responsive flat admin interface customizable by the admin itself**.
@@ -34,7 +34,7 @@ django-admin-interface is a modern **responsive flat admin interface customizabl
 - `NEW` List filter highlight selected options
 - List filter dropdown
 - List filter sticky
-- Form controls sticky *(pagination and save/delete buttons)*
+- Form controls sticky *(actions, pagination and save/delete buttons)*
 - Compatibility / style optimizations for:
   - `django-ckeditor`
   - `django-dynamic-raw-id`
@@ -44,7 +44,7 @@ django-admin-interface is a modern **responsive flat admin interface customizabl
   - `django-streamfield`
   - `django-tabbed-admin`
   - `sorl-thumbnail`
-- Translated in many languages: `de`, `es`, `fa`, `fr`, `it`, `pl`, `pt_BR`, `ru`, `tr`
+- Translated in many languages: `ar`, `de`, `es`, `fa`, `fr`, `it`, `pl`, `pt_BR`, `ru`, `tr`
 
 ## Installation
 - Run `pip install django-admin-interface`
@@ -313,6 +313,8 @@ Released under [MIT License](LICENSE.txt).
 - [`django-cache-cleaner`](https://github.com/fabiocaccamo/django-cache-cleaner) - clear the entire cache or individual caches easily using the admin panel or management command. 🧹✨
 
 - [`django-colorfield`](https://github.com/fabiocaccamo/django-colorfield) - simple color field for models with a nice color-picker in the admin. 🎨
+
+- [`django-email-validators`](https://github.com/fabiocaccamo/django-email-validators) - no more invalid or disposable emails in your database. ✉️ ✅
 
 - [`django-extra-settings`](https://github.com/fabiocaccamo/django-extra-settings) - config and manage typed extra settings using just the django admin. ⚙️
 
